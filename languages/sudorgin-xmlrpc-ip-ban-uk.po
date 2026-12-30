@@ -1,0 +1,147 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: uk\n"
+
+msgid "0 means no end."
+msgstr "0 означає безстроково."
+
+msgid "Address"
+msgstr "Адреса"
+
+msgid "Addresses seen in trial mode"
+msgstr "Адреси, помічені в пробному режимі"
+
+msgid "Article about the plugin"
+msgstr "Стаття про плагін"
+
+msgid "Ban length, days"
+msgstr "Строк бану, днів"
+
+msgid "Banned addresses"
+msgstr "Забанені адреси"
+
+msgid "Banning was not switched on: confirm that the address shown as yours is really yours."
+msgstr "Бан не ввімкнено: підтвердьте, що показана адреса справді ваша."
+
+msgid "Banning: an address that calls xmlrpc.php loses access to the site"
+msgstr "Бан: адреса, що звернулася до xmlrpc.php, втрачає доступ до сайту"
+
+msgid "Bans saved earlier are in force again: %d."
+msgstr "Знову діють бани, збережені раніше: %d."
+
+msgid "Bans the IP address that sends requests to xmlrpc.php. Starts in trial mode: it only lists addresses until you switch banning on."
+msgstr "Банить IP-адресу, яка шле запити до xmlrpc.php. Починає в пробному режимі: лише записує адреси, доки ви не ввімкнете бан."
+
+msgid "Check for a new version"
+msgstr "Перевірити оновлення"
+
+msgid "Clear the lists"
+msgstr "Очистити списки"
+
+msgid "Compare it with any \"what is my IP\" service before you switch banning on."
+msgstr "Перед увімкненням бану порівняйте її з будь-яким сервісом «мій IP»."
+
+msgid "First request"
+msgstr "Перший запит"
+
+msgid "Hide this notice"
+msgstr "Більше не показувати"
+
+msgid "If you lock yourself out: add define( 'SXBAN_DISABLE', true ); to wp-config.php, clear the lists here and remove the line. Or rename the plugin folder over FTP, open Plugins in the admin, rename the folder back and activate the plugin. Renaming alone does not remove bans."
+msgstr "Якщо закрили доступ собі: додайте define( 'SXBAN_DISABLE', true ); у wp-config.php, очистьте тут списки й приберіть рядок. Або перейменуйте теку плагіна через FTP, відкрийте в адмінці «Плагіни», поверніть назву теки та ввімкніть плагін. Саме перейменування банів не знімає."
+
+msgid "Jetpack is active and works through XML-RPC. In banning mode its servers will be banned unless their addresses are in the never ban list."
+msgstr "Активний Jetpack, він працює через XML-RPC. У режимі бану його сервери буде забанено, якщо їхніх адрес немає в списку «Ніколи не банити»."
+
+msgid "Largest number of addresses in the list"
+msgstr "Найбільша кількість адрес у списку"
+
+msgid "Mode"
+msgstr "Режим"
+
+msgid "Never ban"
+msgstr "Ніколи не банити"
+
+msgid "Not an IP address or range, not saved: %s"
+msgstr "Це не IP-адреса і не діапазон, не збережено: %s"
+
+msgid "Off"
+msgstr "Вимкнено"
+
+msgid "One address or range per line, for example 203.0.113.5 or 203.0.113.0/24. Put here your office, VPN and the services that use XML-RPC."
+msgstr "По одній адресі чи діапазону в рядку, наприклад 203.0.113.5 або 203.0.113.0/24. Впишіть сюди офіс, VPN і сервіси, що користуються XML-RPC."
+
+msgid "Only if your site is behind your own proxy or load balancer: then the visitor address is taken from X-Forwarded-For. Leave empty otherwise."
+msgstr "Лише якщо сайт стоїть за вашим проксі чи балансувальником: тоді адреса відвідувача береться з X-Forwarded-For. В інших випадках залиште порожнім."
+
+msgid "Questions: in the comments under the article"
+msgstr "Запитання: у коментарях під статтею"
+
+msgid "SXBAN_DISABLE is set in wp-config.php: the plugin blocks nobody."
+msgstr "У wp-config.php задано SXBAN_DISABLE: плагін нікого не блокує."
+
+msgid "Saved bans"
+msgstr "Збережені бани"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+msgid "The WordPress mobile app works through XML-RPC: using it bans the address of your phone. One address can belong to many people (mobile network, office, VPN), and the ban closes the site to all of them."
+msgstr "Застосунок WordPress для телефона працює через XML-RPC: звернення з нього банить адресу телефона. За однією адресою може бути багато людей (мобільна мережа, офіс, VPN), і бан закриє сайт їм усім."
+
+msgid "The address shown above is really mine"
+msgstr "Адреса, показана вище, справді моя"
+
+msgid "The ban on %s was removed."
+msgstr "Бан адреси %s знято."
+
+msgid "The list is empty."
+msgstr "Список порожній."
+
+msgid "The lists were cleared."
+msgstr "Списки очищено."
+
+msgid "The newest 200 are shown. Remove any other ban here:"
+msgstr "Показано 200 останніх. Бан з будь-якої іншої адреси знімається тут:"
+
+msgid "The site seems to be behind a proxy: the server sees %1$s, the proxy header says %2$s. Do not switch banning on until the server passes the real visitor address, or add the proxy to the trusted list."
+msgstr "Схоже, сайт стоїть за проксі: сервер бачить %1$s, а в заголовку проксі вказано %2$s. Не вмикайте бан, доки сервер не передає справжню адресу відвідувача, або додайте проксі до списку довірених."
+
+msgid "These bans were saved earlier. They are not applied now and work again when you switch banning on."
+msgstr "Ці бани збережено раніше. Зараз вони не діють і запрацюють знову, коли ви ввімкнете бан."
+
+msgid "This address is not in the list of bans."
+msgstr "Такої адреси в списку банів немає."
+
+msgid "Trial: list the addresses, block nobody"
+msgstr "Пробний: записувати адреси, нікого не блокувати"
+
+msgid "Trusted proxies"
+msgstr "Довірені проксі"
+
+msgid "Unban"
+msgstr "Зняти бан"
+
+msgid "When the list is full, the oldest address leaves it."
+msgstr "Коли список повний, із нього виходить найстаріша адреса."
+
+msgid "XML-RPC IP Ban"
+msgstr "XML-RPC IP Ban"
+
+msgid "XML-RPC IP Ban is in trial mode: it lists addresses that call xmlrpc.php and blocks nobody."
+msgstr "XML-RPC IP Ban працює в пробному режимі: записує адреси, які звертаються до xmlrpc.php, і нікого не блокує."
+
+msgid "You are not allowed to do this."
+msgstr "У вас немає прав на цю дію."
+
+msgid "Your address %s was added to the never ban list."
+msgstr "Вашу адресу %s додано до списку «Ніколи не банити»."
+
+msgid "Your address is local, unknown or belongs to Cloudflare. Such addresses are never banned. If every visitor looks like this, the plugin bans nobody until the server passes real addresses. In banning mode it still refuses xmlrpc.php to them."
+msgstr "Ваша адреса локальна, невідома або належить Cloudflare. Такі адреси не баняться. Якщо так виглядає кожен відвідувач, плагін нікого не забанить, доки сервер не почне передавати справжні адреси. У режимі бану xmlrpc.php для них усе одно закрито."
+
+msgid "Your address, as the server sees it:"
+msgstr "Ваша адреса, якою її бачить сервер:"
+
